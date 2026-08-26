@@ -1,0 +1,6 @@
+{
+  "name": "AURA - Autonomous AI Commerce Engine",
+  "description": "Autonomous Revenue & Agentic Commerce Engine. Features agent-readable catalog, multi-agent checkout orchestration, payment gateway integration, audit trail, price radar, and merchant growth analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
